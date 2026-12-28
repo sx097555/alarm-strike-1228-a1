@@ -4,8 +4,8 @@
 import os
 
 ENTRY = (
-    "You set me for 6:30, negotiated me to 7:15, then 7:40, then whenever, "
-    "so today I honored the final contract."
+    "After you bargained my 6:30 alarm down to 7:15, then 7:40, then "
+    "'whenever,' I went on strike and honored the final contract."
 )
 
 
